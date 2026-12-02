@@ -1,0 +1,811 @@
+﻿article_id,model,status,error,subject,category,event_type,reason,tone,is_cancellation,confidence,evidence,classified_at,raw_response
+art_8e07bb147048,mistralai/mistral-small-3.2-24b-instruct,ok,,Last Ditch Bar and Arts Venue,company,boycott,relaxation of mask policy,negative,yes,0.8,social media pile-ons and a heated community meeting,2026-12-02T14:43:33,"{
+  ""subject"": ""Last Ditch Bar and Arts Venue"",
+  ""category"": ""company"",
+  ""event_type"": ""boycott"",
+  ""reason"": ""relaxation of mask policy"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""social media pile-ons and a heated community meeting""
+}"
+art_de1e3c5332ea,mistralai/mistral-small-3.2-24b-instruct,ok,,"Jimmy Savile, Huw Edwards, Rolf Harris, Norwich City Councillor, supporter of Palestinian rights",person,public_debate,exposure of hidden darker side and hypocrisy,neutral,no,0.8,"The article discusses the hidden darker sides of public figures and the potential for intolerance within movements, but does not mention any specific actions of boycott, dismissal, or removal.",2026-12-02T14:44:27,"{
+  ""subject"": ""Jimmy Savile, Huw Edwards, Rolf Harris, Norwich City Councillor, supporter of Palestinian rights"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""exposure of hidden darker side and hypocrisy"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The article discusses the hidden darker sides of public figures and the potential for intolerance within movements, but does not mention any specific actions of boycott, dismissal, or removal.""
+}"
+art_a7b9ba1e5ded,mistralai/mistral-small-3.2-24b-instruct,ok,,Enes Kanter and 217 WNBA players,person,public_debate,controversial demand over real threat to league,negative,uncertain,0.3,controversial demand from 217 WNBA players over real threat to league,2026-12-02T14:47:10,"{
+  ""subject"": ""Enes Kanter and 217 WNBA players"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""controversial demand over real threat to league"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""uncertain"",
+  ""confidence"": 0.3,
+  ""evidence"": ""controversial demand from 217 WNBA players over real threat to league""
+}"
+art_e6ec010950a8,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,neutral,no,0.0,Заголовок не содержит признаков культуры отмены,2026-12-02T14:47:10,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""Заголовок не содержит признаков культуры отмены""
+}"
+art_f34d4c3643e9,mistralai/mistral-small-3.2-24b-instruct,ok,,Corgi,company,public_debate,controversial management practices and rapid expansion in the insurance industry,neutral,no,0.8,"The article discusses internal drama and management practices at Corgi, but does not mention any public boycott, dismissal, or removal.",2026-12-02T14:44:27,"{
+  ""subject"": ""Corgi"",
+  ""category"": ""company"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""controversial management practices and rapid expansion in the insurance industry"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The article discusses internal drama and management practices at Corgi, but does not mention any public boycott, dismissal, or removal.""
+}"
+art_8125d54b4ac6,mistralai/mistral-small-3.2-24b-instruct,ok,,Lindsay Andrews and Fouks,person,public_debate,"criticism of the impact of increasing female representation in various fields, particularly the legal profession, and its effects on the rule of law and meritocracy",negative,no,0.8,"The article discusses the views of Lindsay Andrews and Fouks on the 'Great Feminization' and its implications, including the potential impact on the legal system and meritocracy, without any explicit calls for boycott, dismissal, or removal.",2026-12-02T14:44:27,"{
+  ""subject"": ""Lindsay Andrews and Fouks"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""criticism of the impact of increasing female representation in various fields, particularly the legal profession, and its effects on the rule of law and meritocracy"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The article discusses the views of Lindsay Andrews and Fouks on the 'Great Feminization' and its implications, including the potential impact on the legal system and meritocracy, without any explicit calls for boycott, dismissal, or removal.""
+}"
+art_21a13f02260e,mistralai/mistral-small-3.2-24b-instruct,ok,,George Mitchell,person,removal,ties to Jeffrey Epstein,negative,yes,1.0,The University of Maine will strip former Senator George Mitchell’s name off of campus buildings and a scholarship due to his ties to sex offender and financier Jeffrey Epstein.,2026-12-02T14:44:27,"{
+  ""subject"": ""George Mitchell"",
+  ""category"": ""person"",
+  ""event_type"": ""removal"",
+  ""reason"": ""ties to Jeffrey Epstein"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 1.0,
+  ""evidence"": ""The University of Maine will strip former Senator George Mitchell’s name off of campus buildings and a scholarship due to his ties to sex offender and financier Jeffrey Epstein.""
+}"
+art_d4007ee8f3d1,mistralai/mistral-small-3.2-24b-instruct,ok,,Seth Michael Day and Heather Thompson Day,person,dismissal,child abuse charges and sexual assault allegations,negative,yes,0.8,Seth Day was placed on administrative leave from Southwestern Adventist University due to felony charges of sexual assault of a child.,2026-12-02T14:44:30,"{
+  ""subject"": ""Seth Michael Day and Heather Thompson Day"",
+  ""category"": ""person"",
+  ""event_type"": ""dismissal"",
+  ""reason"": ""child abuse charges and sexual assault allegations"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Seth Day was placed on administrative leave from Southwestern Adventist University due to felony charges of sexual assault of a child.""
+}"
+art_0b62cd1045ed,mistralai/mistral-small-3.2-24b-instruct,ok,,"Ansel Elgort, Chris Brown, R. Kelly",person,public_debate,allegations and scandals,neutral,no,0.8,"Ansel Elgort was once thrown into the spotlight of some MeToo allegations that were pretty serious. But the date of these allegations speaks for itself. June 2020. While people were focused on Black Lives Matter protests and a global pandemic, Ansel got to continue in West Side Story as if nothing ever happened.",2026-12-02T14:44:30,"{
+  ""subject"": ""Ansel Elgort, Chris Brown, R. Kelly"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""allegations and scandals"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Ansel Elgort was once thrown into the spotlight of some MeToo allegations that were pretty serious. But the date of these allegations speaks for itself. June 2020. While people were focused on Black Lives Matter protests and a global pandemic, Ansel got to continue in West Side Story as if nothing ever happened.""
+}"
+art_ad8e77858bb8,mistralai/mistral-small-3.2-24b-instruct,ok,,Ansel Elgort,person,public_debate,MeToo allegations,negative,no,0.7,"Ansel Elgort was once thrown into the spotlight of some MeToo allegations that were pretty serious. But the date of these allegations speaks for itself. June 2020. While people were focused on Black Lives Matter protests and a global pandemic, Ansel got to continue in West Side Story as if nothing ever happened.",2026-12-02T14:44:31,"{
+  ""subject"": ""Ansel Elgort"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""MeToo allegations"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.7,
+  ""evidence"": ""Ansel Elgort was once thrown into the spotlight of some MeToo allegations that were pretty serious. But the date of these allegations speaks for itself. June 2020. While people were focused on Black Lives Matter protests and a global pandemic, Ansel got to continue in West Side Story as if nothing ever happened.""
+}"
+art_6e40ad3c3d11,mistralai/mistral-small-3.2-24b-instruct,ok,,Foo Fighters,cultural_work,public_debate,AIDS denialism,negative,no,0.7,"The headline suggests that Foo Fighters were AIDS denialists, but the article does not provide evidence of public backlash or cancellation efforts.",2026-12-02T14:44:32,"{
+  ""subject"": ""Foo Fighters"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""AIDS denialism"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.7,
+  ""evidence"": ""The headline suggests that Foo Fighters were AIDS denialists, but the article does not provide evidence of public backlash or cancellation efforts.""
+}"
+art_cead430cde0d,mistralai/mistral-small-3.2-24b-instruct,ok,,Ye and Say Agency,unclear,unclear,alleged fraud and controversial statements regarding Adolf Hitler and use of Nazi symbols,negative,yes,0.7,"Lawmakers and activists had been pushing hard for the cancellation, demanding Ye show support for Russia’s military operations in Ukraine before performing. Ticket holders started demanding refunds plus compensation for travel expenses and emotional distress.",2026-12-02T14:44:33,"{
+  ""subject"": ""Ye and Say Agency"",
+  ""category"": ""person|company"",
+  ""event_type"": ""boycott|dismissal|removal|public_apology|backlash|public_debate|other|unclear"",
+  ""reason"": ""alleged fraud and controversial statements regarding Adolf Hitler and use of Nazi symbols"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.7,
+  ""evidence"": ""Lawmakers and activists had been pushing hard for the cancellation, demanding Ye show support for Russia’s military operations in Ukraine before performing. Ticket holders started demanding refunds plus compensation for travel expenses and emotional distress.""
+}"
+art_4ba60a800dc7,mistralai/mistral-small-3.2-24b-instruct,ok,,Chief Justice John Roberts,person,boycott,protests against his decisions and personal presence in Maine,negative,yes,0.8,"protesters forming flotillas, local newspaper columnist recommending to give him the finger, calls to yell, boo, refuse to serve him, post signs, write letters, and organize protests near his home and local stores",2026-12-02T14:44:37,"{
+  ""subject"": ""Chief Justice John Roberts"",
+  ""category"": ""person"",
+  ""event_type"": ""boycott"",
+  ""reason"": ""protests against his decisions and personal presence in Maine"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""protesters forming flotillas, local newspaper columnist recommending to give him the finger, calls to yell, boo, refuse to serve him, post signs, write letters, and organize protests near his home and local stores""
+}"
+art_891cc9b073d9,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,neutral,no,1.0,"The article is a neutral report about a candidate forum hosted by KZMU, with no evidence of public backlash, boycott, or cancellation culture.",2026-12-02T14:44:36,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 1.0,
+  ""evidence"": ""The article is a neutral report about a candidate forum hosted by KZMU, with no evidence of public backlash, boycott, or cancellation culture.""
+}"
+art_2b7f824d3169,mistralai/mistral-small-3.2-24b-instruct,ok,,United Conservative Party (UCP) and separatists within it,organization,public_debate,Debate over the influence and role of separatists within the UCP,neutral,no,0.9,"The text discusses internal debates and strategies within the UCP regarding separatists, including calls for them to 'stand down' and be 'shown the door,' but does not indicate a public boycott or cancellation campaign.",2026-12-02T14:44:39,"{
+  ""subject"": ""United Conservative Party (UCP) and separatists within it"",
+  ""category"": ""organization"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""Debate over the influence and role of separatists within the UCP"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text discusses internal debates and strategies within the UCP regarding separatists, including calls for them to 'stand down' and be 'shown the door,' but does not indicate a public boycott or cancellation campaign.""
+}"
+art_02c17ba12f22,mistralai/mistral-small-3.2-24b-instruct,ok,,United Conservative Party (UCP) and separatists within it,organization,public_debate,Debate over the influence of separatists within the UCP and calls for their removal or containment,negative,no,0.8,"Former premier Jason Kenney advocates a purge of separatists from the UCP after the referendum vote because, as he puts it: 'There clearly is a problem.' Kenney says the UCP must decide if it is a party with a commitment to Canada. If it is, then the separatists have to be 'shown the door.'",2026-12-02T14:44:37,"{
+  ""subject"": ""United Conservative Party (UCP) and separatists within it"",
+  ""category"": ""organization"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""Debate over the influence of separatists within the UCP and calls for their removal or containment"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Former premier Jason Kenney advocates a purge of separatists from the UCP after the referendum vote because, as he puts it: 'There clearly is a problem.' Kenney says the UCP must decide if it is a party with a commitment to Canada. If it is, then the separatists have to be 'shown the door.'""
+}"
+art_4ec5224de1cf,mistralai/mistral-small-3.2-24b-instruct,ok,,"nine largest national banks in the U.S. (JPMorgan Chase Bank, Bank of America, Citibank, Wells Fargo Bank, U.S. Bank, Capital One, PNC Bank, TD Bank, and BMO Bank)",company,public_debate,alleged discrimination against conservative political and religious groups by closing accounts or refusing credit,negative,no,0.8,"The investigation confirmed that religious groups were singled out for stances on abortion, LGBTQ issues, religious persecution, and other social issues.",2026-12-02T14:44:41,"{
+  ""subject"": ""nine largest national banks in the U.S. (JPMorgan Chase Bank, Bank of America, Citibank, Wells Fargo Bank, U.S. Bank, Capital One, PNC Bank, TD Bank, and BMO Bank)"",
+  ""category"": ""company"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""alleged discrimination against conservative political and religious groups by closing accounts or refusing credit"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The investigation confirmed that religious groups were singled out for stances on abortion, LGBTQ issues, religious persecution, and other social issues.""
+}"
+art_e4bbe26df877,mistralai/mistral-small-3.2-24b-instruct,ok,,Shane Gillis,person,public_debate,jokes about modern women and their behavior,negative,no,0.7,liberal women (and their beta male counterparts) are raging across social media while their cohorts in the mainstream media publish endless attacks against Shane Gillis,2026-12-02T14:44:39,"{
+  ""subject"": ""Shane Gillis"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""jokes about modern women and their behavior"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.7,
+  ""evidence"": ""liberal women (and their beta male counterparts) are raging across social media while their cohorts in the mainstream media publish endless attacks against Shane Gillis""
+}"
+art_da81d0e3fba0,mistralai/mistral-small-3.2-24b-instruct,ok,,Cambridge University Free Speech Society (CUFSS),organization,public_debate,alleged free speech problem at the University of Cambridge,neutral,no,0.9,"The society has said that it aims to become 'a home for open discussion,' and to move towards a university 'where everyone, of every view, can speak their mind, disagree openly, and meet views that differ from their own'.",2026-12-02T14:44:43,"{
+  ""subject"": ""Cambridge University Free Speech Society (CUFSS)"",
+  ""category"": ""organization"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""alleged free speech problem at the University of Cambridge"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The society has said that it aims to become 'a home for open discussion,' and to move towards a university 'where everyone, of every view, can speak their mind, disagree openly, and meet views that differ from their own'.""
+}"
+art_1ca7907a45e2,mistralai/mistral-small-3.2-24b-instruct,ok,,"data center developers, utilities, and investors",company,boycott,community opposition to data center projects,neutral,yes,0.8,"opposition blocked or delayed about $130 billion in data center projects in the first three months of 2026, roughly matching the total for all of 2025. Active local opposition groups more than doubled in a single quarter, to more than 800 across 49 states.",2026-12-02T14:44:45,"{
+  ""subject"": ""data center developers, utilities, and investors"",
+  ""category"": ""company"",
+  ""event_type"": ""boycott"",
+  ""reason"": ""community opposition to data center projects"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""opposition blocked or delayed about $130 billion in data center projects in the first three months of 2026, roughly matching the total for all of 2025. Active local opposition groups more than doubled in a single quarter, to more than 800 across 49 states.""
+}"
+art_4caefba44a93,mistralai/mistral-small-3.2-24b-instruct,ok,,Columbia Open Discourse Alliance,organization,removal,backlash over an op-ed on the Cornell rape case,negative,yes,0.8,"The Columbia Open Discourse Alliance canceled a 'press freedom' event due to backlash over an op-ed, stating that they couldn't host the event when 'so many survivors felt that their stories were under attack or weren’t being believed.'",2026-12-02T14:44:46,"{
+  ""subject"": ""Columbia Open Discourse Alliance"",
+  ""category"": ""organization"",
+  ""event_type"": ""removal"",
+  ""reason"": ""backlash over an op-ed on the Cornell rape case"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The Columbia Open Discourse Alliance canceled a 'press freedom' event due to backlash over an op-ed, stating that they couldn't host the event when 'so many survivors felt that their stories were under attack or weren’t being believed.'""
+}"
+art_2f1a0e016339,mistralai/mistral-small-3.2-24b-instruct,ok,,"Big Banks (JPMorgan Chase, PNC, Wells Fargo, Capital One, Citibank, Bank of America)",company,boycott,"political views, religious beliefs, and conflicts with the banks’ own values",negative,yes,0.9,"Major U.S. banks denied financial services to conservative businesses, Trump merchandise sellers and Christian organizations, with employees citing customers’ political views, religious beliefs and conflicts with the banks’ own values.",2026-12-02T14:44:47,"{
+  ""subject"": ""Big Banks (JPMorgan Chase, PNC, Wells Fargo, Capital One, Citibank, Bank of America)"",
+  ""category"": ""company"",
+  ""event_type"": ""boycott"",
+  ""reason"": ""political views, religious beliefs, and conflicts with the banks’ own values"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Major U.S. banks denied financial services to conservative businesses, Trump merchandise sellers and Christian organizations, with employees citing customers’ political views, religious beliefs and conflicts with the banks’ own values.""
+}"
+art_3b91340ae675,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,neutral,no,0.0,"The article discusses economic topics such as inflation, AI debt, and Federal Reserve policies without any mention of public backlash, boycott, or cancellation.",2026-12-02T14:44:49,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""The article discusses economic topics such as inflation, AI debt, and Federal Reserve policies without any mention of public backlash, boycott, or cancellation.""
+}"
+art_7a0da084b559,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,neutral,no,0.0,"The text does not provide any evidence of public backlash, boycott, or cancellation.",2026-12-02T14:44:50,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""The text does not provide any evidence of public backlash, boycott, or cancellation.""
+}"
+art_93cf8bb92422,mistralai/mistral-small-3.2-24b-instruct,ok,,Steven Smith,person,public_debate,discussion on statesmanship and political leadership,neutral,no,0.9,"Interview about Steven Smith's new book on statesmanship, discussing its relevance and criticism of political science education.",2026-12-02T14:44:51,"{
+  ""subject"": ""Steven Smith"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""discussion on statesmanship and political leadership"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Interview about Steven Smith's new book on statesmanship, discussing its relevance and criticism of political science education.""
+}"
+art_c4b2ffbd6907,mistralai/mistral-small-3.2-24b-instruct,ok,,Shane Gillis,person,backlash,jokes about women's clothing and sexual assault,negative,no,0.8,Many people called it tone-deaf of Gillis to make such comments following the reports around a former Cornell University student who alleged she was gang-raped at an on-campus fraternity house in 2024.,2026-12-02T14:44:54,"{
+  ""subject"": ""Shane Gillis"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""jokes about women's clothing and sexual assault"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Many people called it tone-deaf of Gillis to make such comments following the reports around a former Cornell University student who alleged she was gang-raped at an on-campus fraternity house in 2024.""
+}"
+art_27871c32deb1,mistralai/mistral-small-3.2-24b-instruct,ok,,Akira Kurosawa's High and Low and its remakes,cultural_work,public_debate,discussion on the gains and losses in remakes of the film,neutral,no,0.9,"The article discusses the themes and adaptations of the film, without any calls for boycott or removal.",2026-12-02T14:44:58,"{
+  ""subject"": ""Akira Kurosawa's High and Low and its remakes"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""discussion on the gains and losses in remakes of the film"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The article discusses the themes and adaptations of the film, without any calls for boycott or removal.""
+}"
+art_dfccf445589d,mistralai/mistral-small-3.2-24b-instruct,ok,,J.K. Rowling and corporations promoting woke agendas,unclear,unclear,opposition to woke agendas and transgender rights,negative,yes,0.7,The Rainbow Mafia is still after famed author J.K. Rowling... and who have dared speak out against leftist woke orthodoxy.,2026-12-02T14:45:00,"{
+  ""subject"": ""J.K. Rowling and corporations promoting woke agendas"",
+  ""category"": ""person|company"",
+  ""event_type"": ""boycott|public_debate"",
+  ""reason"": ""opposition to woke agendas and transgender rights"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.7,
+  ""evidence"": ""The Rainbow Mafia is still after famed author J.K. Rowling... and who have dared speak out against leftist woke orthodoxy.""
+}"
+art_d7c3fef48c84,mistralai/mistral-small-3.2-24b-instruct,ok,,Jenny Gilruth,person,public_debate,"criticism of her speech at the SNP conference, particularly her comments on LGBT rights and far-right threats",negative,no,0.8,"The article criticizes Jenny Gilruth's speech, calling it 'incoherent and infuriating' and questioning her rhetoric about LGBT rights and far-right threats.",2026-12-02T14:45:04,"{
+  ""subject"": ""Jenny Gilruth"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""criticism of her speech at the SNP conference, particularly her comments on LGBT rights and far-right threats"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The article criticizes Jenny Gilruth's speech, calling it 'incoherent and infuriating' and questioning her rhetoric about LGBT rights and far-right threats.""
+}"
+art_20d55b57a925,mistralai/mistral-small-3.2-24b-instruct,ok,,"Vivek Murthy, Biden administration, social media companies",unclear,unclear,alleged censorship and suppression of free speech,negative,no,0.8,"The Biden administration’s “Censorship-Industrial Complex” had grander ambitions than controlling just what Americans said about COVID-19, new documents obtained by the Daily Caller News Foundation show.",2026-12-02T14:45:07,"{
+  ""subject"": ""Vivek Murthy, Biden administration, social media companies"",
+  ""category"": ""person|government|company"",
+  ""event_type"": ""public_debate|backlash"",
+  ""reason"": ""alleged censorship and suppression of free speech"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The Biden administration’s “Censorship-Industrial Complex” had grander ambitions than controlling just what Americans said about COVID-19, new documents obtained by the Daily Caller News Foundation show.""
+}"
+art_031f32b644df,mistralai/mistral-small-3.2-24b-instruct,ok,,Biden administration,government,public_debate,alleged censorship and pressure on social media companies to remove content labeled as misinformation,negative,no,0.8,"The documents show the Biden administration's efforts to pressure social media companies to remove content, including accurate information, and the involvement of the Surgeon General's office in this process.",2026-12-02T14:45:10,"{
+  ""subject"": ""Biden administration"",
+  ""category"": ""government"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""alleged censorship and pressure on social media companies to remove content labeled as misinformation"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The documents show the Biden administration's efforts to pressure social media companies to remove content, including accurate information, and the involvement of the Surgeon General's office in this process.""
+}"
+art_53c63a9c75c7,mistralai/mistral-small-3.2-24b-instruct,ok,,American college students,person,public_debate,perception of hate speech and justification of violence to stop it,negative,no,0.8,The survey found nearly half of American college students (45 percent) believe that physical violence can be justified to stop 'hate speech.',2026-12-02T14:45:14,"{
+  ""subject"": ""American college students"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""perception of hate speech and justification of violence to stop it"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The survey found nearly half of American college students (45 percent) believe that physical violence can be justified to stop 'hate speech.'""
+}"
+art_fdf8021e9bda,mistralai/mistral-small-3.2-24b-instruct,ok,,Dr. Jessica Peck and American Family Radio,media,unclear,null,neutral,no,0.9,"The text is a promotional and educational segment about family discipleship and the impact of AI, with no evidence of public backlash, boycott, or calls for cancellation.",2026-12-02T14:45:16,"{
+  ""subject"": ""Dr. Jessica Peck and American Family Radio"",
+  ""category"": ""media"",
+  ""event_type"": ""unclear"",
+  ""reason"": ""null"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text is a promotional and educational segment about family discipleship and the impact of AI, with no evidence of public backlash, boycott, or calls for cancellation.""
+}"
+art_fdde2628340a,mistralai/mistral-small-3.2-24b-instruct,ok,,"The Simpsons, Apu",cultural_work,public_debate,accusations of 'racist stereotyping' and subsequent changes to the character,negative,no,0.8,The Simpsons has finally let the the Indian character Apu speak again after nearly a decade of silence prompted by previous accusations of 'racist stereotyping' levelled at the show.,2026-12-02T14:45:50,"{
+  ""subject"": ""The Simpsons, Apu"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""accusations of 'racist stereotyping' and subsequent changes to the character"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The Simpsons has finally let the the Indian character Apu speak again after nearly a decade of silence prompted by previous accusations of 'racist stereotyping' levelled at the show.""
+}"
+art_0e839fb3f38f,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,negative,uncertain,0.3,ultraconservateurs à lassaut des livres et des dessins animés pour la jeunesse,2026-12-02T14:47:10,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""uncertain"",
+  ""confidence"": 0.3,
+  ""evidence"": ""ultraconservateurs à lassaut des livres et des dessins animés pour la jeunesse""
+}"
+art_d40ef1761cef,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,neutral,no,1.0,"The text is a discussion about family discipleship in the age of AI, with no mention of public backlash, boycott, or cancellation.",2026-12-02T14:45:53,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 1.0,
+  ""evidence"": ""The text is a discussion about family discipleship in the age of AI, with no mention of public backlash, boycott, or cancellation.""
+}"
+art_0fd6ab58a167,mistralai/mistral-small-3.2-24b-instruct,ok,,Arizona Eye Doctor,person,dismissal,anti-Semitic remarks,negative,yes,0.8,Arizona Eye Doctor Fired After Saying Jews Pray To 'The Synagogue of Satan',2026-12-02T14:45:56,"{
+  ""subject"": ""Arizona Eye Doctor"",
+  ""category"": ""person"",
+  ""event_type"": ""dismissal"",
+  ""reason"": ""anti-Semitic remarks"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Arizona Eye Doctor Fired After Saying Jews Pray To 'The Synagogue of Satan'""
+}"
+art_ecff55317a65,mistralai/mistral-small-3.2-24b-instruct,ok,,Cornell University,organization,public_debate,ideological bias and lack of diversity in faculty,negative,no,0.7,"Cornell professors disrupt events, launch campaigns to fire the remaining conservative faculty, and foster a cancel campaign culture on campus.",2026-12-02T14:45:59,"{
+  ""subject"": ""Cornell University"",
+  ""category"": ""organization"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""ideological bias and lack of diversity in faculty"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.7,
+  ""evidence"": ""Cornell professors disrupt events, launch campaigns to fire the remaining conservative faculty, and foster a cancel campaign culture on campus.""
+}"
+art_1f76172a8e61,mistralai/mistral-small-3.2-24b-instruct,ok,,Shane Gillis,person,backlash,controversial jokes about women's gym attire,negative,no,0.8,Comedian Shane Gillis sparked backlash after he mocked women at the gym during his 'Saturday Night Live' monologue.,2026-12-02T14:45:59,"{
+  ""subject"": ""Shane Gillis"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""controversial jokes about women's gym attire"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Comedian Shane Gillis sparked backlash after he mocked women at the gym during his 'Saturday Night Live' monologue.""
+}"
+art_147537a0bf49,mistralai/mistral-small-3.2-24b-instruct,ok,,Cornell University,organization,public_debate,ideological bias and lack of diversity in faculty,negative,no,0.8,"Cornell professors disrupt events, launch campaigns to fire the remaining conservative faculty, and foster a cancel campaign culture on campus.",2026-12-02T14:46:04,"{
+  ""subject"": ""Cornell University"",
+  ""category"": ""organization"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""ideological bias and lack of diversity in faculty"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Cornell professors disrupt events, launch campaigns to fire the remaining conservative faculty, and foster a cancel campaign culture on campus.""
+}"
+art_ae6ab4d8fe25,mistralai/mistral-small-3.2-24b-instruct,ok,,Sam Morril,person,public_debate,controversial jokes and stand-up comedy style,neutral,no,0.8,"Sam has navigated the tricky balance between edgy masculinity and progressivism in a way that many other comics who share his tone and delivery have completely eschewed, lazing instead in the boring territory of Boo Hoo Cancel Culture™.",2026-12-02T14:46:05,"{
+  ""subject"": ""Sam Morril"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""controversial jokes and stand-up comedy style"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Sam has navigated the tricky balance between edgy masculinity and progressivism in a way that many other comics who share his tone and delivery have completely eschewed, lazing instead in the boring territory of Boo Hoo Cancel Culture™.""
+}"
+art_655a74f572f5,mistralai/mistral-small-3.2-24b-instruct,ok,,Student who told protester 'Go back to your own country',person,dismissal,offensive comment towards a protester,negative,yes,0.8,The student has apologized and withdrawn from the University of St. Thomas.,2026-12-02T14:46:06,"{
+  ""subject"": ""Student who told protester 'Go back to your own country'"",
+  ""category"": ""person"",
+  ""event_type"": ""dismissal"",
+  ""reason"": ""offensive comment towards a protester"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The student has apologized and withdrawn from the University of St. Thomas.""
+}"
+art_be54727051cb,mistralai/mistral-small-3.2-24b-instruct,ok,,NHS maternity units in England,organization,other,staff shortages and changing childbirth patterns,negative,no,0.9,maternity services at the hospital have been indefinitely suspended due to staff shortages,2026-12-02T14:46:09,"{
+  ""subject"": ""NHS maternity units in England"",
+  ""category"": ""organization"",
+  ""event_type"": ""other"",
+  ""reason"": ""staff shortages and changing childbirth patterns"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.9,
+  ""evidence"": ""maternity services at the hospital have been indefinitely suspended due to staff shortages""
+}"
+art_080fefc0e090,mistralai/mistral-small-3.2-24b-instruct,ok,,Abdul El-Sayed,person,public_debate,request to disavow the Muslim Brotherhood,neutral,no,0.7,Republicans ask Abdul El-Sayed to disavow the Muslim Brotherhood,2026-12-02T14:47:10,"{
+  ""subject"": ""Abdul El-Sayed"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""request to disavow the Muslim Brotherhood"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.7,
+  ""evidence"": ""Republicans ask Abdul El-Sayed to disavow the Muslim Brotherhood""
+}"
+art_153581d61d7f,mistralai/mistral-small-3.2-24b-instruct,ok,,Sacha Baron Cohen (Ali G),person,boycott,offensive stereotype of young black men,negative,yes,0.8,"There are 'calls for a boycott'. NewsCord, a media-monitoring platform, has asked readers to email cinema chains, 'asking each to leave the film off its screens'.",2026-12-02T14:46:09,"{
+  ""subject"": ""Sacha Baron Cohen (Ali G)"",
+  ""category"": ""person"",
+  ""event_type"": ""boycott"",
+  ""reason"": ""offensive stereotype of young black men"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""There are 'calls for a boycott'. NewsCord, a media-monitoring platform, has asked readers to email cinema chains, 'asking each to leave the film off its screens'.""
+}"
+art_3b7497799c8b,mistralai/mistral-small-3.2-24b-instruct,ok,,Simeon Brown,person,removal,politician interfering in clinical decisions on puberty blockers,negative,yes,0.8,get Simeon Brown out of the bloody Drs office,2026-12-02T14:46:11,"{
+  ""subject"": ""Simeon Brown"",
+  ""category"": ""person"",
+  ""event_type"": ""removal"",
+  ""reason"": ""politician interfering in clinical decisions on puberty blockers"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""get Simeon Brown out of the bloody Drs office""
+}"
+art_b051c888ee0c,mistralai/mistral-small-3.2-24b-instruct,ok,,Shane Gillis,person,public_debate,controversial joke about women's gym attire,negative,no,0.8,"Kenan Thompson said he would sit Shane Gillis down to discuss the comedian's controversial joke about women's gym attire during his recent hosting stint, which drew criticism from fellow entertainers.",2026-12-02T14:46:12,"{
+  ""subject"": ""Shane Gillis"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""controversial joke about women's gym attire"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Kenan Thompson said he would sit Shane Gillis down to discuss the comedian's controversial joke about women's gym attire during his recent hosting stint, which drew criticism from fellow entertainers.""
+}"
+art_c685902767f7,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,neutral,no,0.0,The text does not provide any specific information about a cancellation event or public backlash.,2026-12-02T14:46:13,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""The text does not provide any specific information about a cancellation event or public backlash.""
+}"
+art_da534141a4c6,mistralai/mistral-small-3.2-24b-instruct,ok,,Proposition NN and its supporters,government,public_debate,disagreement over the proposition's impact on tax money and education funding,neutral,no,0.9,Opponents argue the measure would erode the voter protections TABOR was built on.,2026-12-02T14:46:15,"{
+  ""subject"": ""Proposition NN and its supporters"",
+  ""category"": ""government"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""disagreement over the proposition's impact on tax money and education funding"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Opponents argue the measure would erode the voter protections TABOR was built on.""
+}"
+art_f9c0fa5446e8,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,neutral,no,0.0,"The text does not contain any information about public backlash, boycott, or cancellation.",2026-12-02T14:46:16,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""The text does not contain any information about public backlash, boycott, or cancellation.""
+}"
+art_3f555e91c681,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,neutral,no,0.0,Заголовок не содержит информации о культуре отмены,2026-12-02T14:47:13,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""Заголовок не содержит информации о культуре отмены""
+}"
+art_8c634cf715ff,mistralai/mistral-small-3.2-24b-instruct,ok,,The New York Times,media,public_debate,perceived suppression of conservative opinions,negative,no,0.8,Bari Weiss described her fear of how the New York Times has seemingly banned the opinions of half of America from its editorial pages.,2026-12-02T14:46:14,"{
+  ""subject"": ""The New York Times"",
+  ""category"": ""media"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""perceived suppression of conservative opinions"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Bari Weiss described her fear of how the New York Times has seemingly banned the opinions of half of America from its editorial pages.""
+}"
+art_8ebac947d33c,mistralai/mistral-small-3.2-24b-instruct,ok,,Canceling,cultural_work,public_debate,criticism of cancel culture and its impact on free speech,negative,no,0.8,"The book 'Canceling' demonstrates the great harm done to the American republic when labels, social media mobs, and outright bans drive free speech from the public square.",2026-12-02T14:46:17,"{
+  ""subject"": ""Canceling"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""criticism of cancel culture and its impact on free speech"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The book 'Canceling' demonstrates the great harm done to the American republic when labels, social media mobs, and outright bans drive free speech from the public square.""
+}"
+art_c27a8e49a807,mistralai/mistral-small-3.2-24b-instruct,ok,,Jimmy Failla,person,public_debate,discussion of political outcomes and cultural issues,negative,no,0.8,"The text discusses political outcomes and cultural issues, but does not contain any explicit calls for boycott, dismissal, or removal.",2026-12-02T14:46:19,"{
+  ""subject"": ""Jimmy Failla"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""discussion of political outcomes and cultural issues"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The text discusses political outcomes and cultural issues, but does not contain any explicit calls for boycott, dismissal, or removal.""
+}"
+art_4581dd14b01c,mistralai/mistral-small-3.2-24b-instruct,ok,,James Talarico,person,public_debate,discussion about revenge politics and its impact on political unity,neutral,no,0.8,"The article discusses the concept of revenge politics and its negative effects, using James Talarico as an example to teach Democrats about the consequences of such behavior.",2026-12-02T14:46:17,"{
+  ""subject"": ""James Talarico"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""discussion about revenge politics and its impact on political unity"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The article discusses the concept of revenge politics and its negative effects, using James Talarico as an example to teach Democrats about the consequences of such behavior.""
+}"
+art_7e3468cb28b5,mistralai/mistral-small-3.2-24b-instruct,ok,,Donald Trump,person,public_debate,"disappointment with economic policies, foreign policy decisions, and social issues",negative,no,0.7,"Young voters turned their backs on Republicans, motivated by economic concerns and Trump's war with Iran.",2026-12-02T14:46:20,"{
+  ""subject"": ""Donald Trump"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""disappointment with economic policies, foreign policy decisions, and social issues"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.7,
+  ""evidence"": ""Young voters turned their backs on Republicans, motivated by economic concerns and Trump's war with Iran.""
+}"
+art_83cee2f4569b,mistralai/mistral-small-3.2-24b-instruct,ok,,Donald Trump,person,public_debate,disappointment with economic policies and foreign policy decisions,negative,no,0.7,"Young voters turned their backs on Republicans, motivated by economic issues and Trump's war with Iran.",2026-12-02T14:46:21,"{
+  ""subject"": ""Donald Trump"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""disappointment with economic policies and foreign policy decisions"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.7,
+  ""evidence"": ""Young voters turned their backs on Republicans, motivated by economic issues and Trump's war with Iran.""
+}"
+art_e7c123873cdb,mistralai/mistral-small-3.2-24b-instruct,ok,,Helen Andrews,person,public_debate,controversial statement about cancel culture and masculinity,neutral,no,0.7,Controversy ensued after Helen Andrews argued masculinity is not a problem,2026-12-02T14:46:22,"{
+  ""subject"": ""Helen Andrews"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""controversial statement about cancel culture and masculinity"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.7,
+  ""evidence"": ""Controversy ensued after Helen Andrews argued masculinity is not a problem""
+}"
+art_a44c7e59ee2b,mistralai/mistral-small-3.2-24b-instruct,ok,,"Jennifer Welch, Angie Sullivan, Dave Chappelle, Shane Gillis, Isa Casahuga, Russell Brand, Charlie Kirk",person,public_debate,alleged cancel culture incidents and public reactions to controversial statements,negative,no,0.7,"The text discusses various incidents and debates around cancel culture, including the cases of Jennifer Welch, Angie Sullivan, Dave Chappelle, Shane Gillis, Isa Casahuga, and Russell Brand, but does not provide evidence of actual cancellation actions.",2026-12-02T14:46:22,"{
+  ""subject"": ""Jennifer Welch, Angie Sullivan, Dave Chappelle, Shane Gillis, Isa Casahuga, Russell Brand, Charlie Kirk"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""alleged cancel culture incidents and public reactions to controversial statements"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.7,
+  ""evidence"": ""The text discusses various incidents and debates around cancel culture, including the cases of Jennifer Welch, Angie Sullivan, Dave Chappelle, Shane Gillis, Isa Casahuga, and Russell Brand, but does not provide evidence of actual cancellation actions.""
+}"
+art_ef94292891c1,mistralai/mistral-small-3.2-24b-instruct,ok,,Canadian universities,organization,public_debate,"declining trust, cancel culture, identity quotas, self-censorship",negative,no,0.8,"Canadian universities drown in cancel culture, identity quotas and self-censorship",2026-12-02T14:46:23,"{
+  ""subject"": ""Canadian universities"",
+  ""category"": ""organization"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""declining trust, cancel culture, identity quotas, self-censorship"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Canadian universities drown in cancel culture, identity quotas and self-censorship""
+}"
+art_9ca8816832e1,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,neutral,no,1.0,"The article is a neutral review of new books and does not contain any elements of public backlash, boycott, or cancellation.",2026-12-02T14:46:23,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 1.0,
+  ""evidence"": ""The article is a neutral review of new books and does not contain any elements of public backlash, boycott, or cancellation.""
+}"
+art_160a91c69ea2,mistralai/mistral-small-3.2-24b-instruct,ok,,Wes Huff,person,removal,plagiarism allegations,negative,yes,0.9,Peterson Academy and Midwestern Baptist Theological Seminary cut ties with Wes Huff due to plagiarism allegations.,2026-12-02T14:46:24,"{
+  ""subject"": ""Wes Huff"",
+  ""category"": ""person"",
+  ""event_type"": ""removal"",
+  ""reason"": ""plagiarism allegations"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Peterson Academy and Midwestern Baptist Theological Seminary cut ties with Wes Huff due to plagiarism allegations.""
+}"
+art_ac6fb5cef90e,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,unclear,uncertain,0.0,Заголовок и текст недоступны,2026-12-02T14:47:14,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""unclear"",
+  ""is_cancellation"": ""uncertain"",
+  ""confidence"": 0.0,
+  ""evidence"": ""Заголовок и текст недоступны""
+}"
+art_e459d803b0d5,mistralai/mistral-small-3.2-24b-instruct,ok,,"Jennifer Lawrence, Emma Stone, Miss Piggy movie",cultural_work,public_debate,potential plot involving Miss Piggy getting canceled,neutral,no,0.8,"Miss Piggy is a feminist icon, and she said it would be so funny if Miss Piggy got canceled. Now, that is not the plot, necessarily, but it got the wheels turning.",2026-12-02T14:46:25,"{
+  ""subject"": ""Jennifer Lawrence, Emma Stone, Miss Piggy movie"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""potential plot involving Miss Piggy getting canceled"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Miss Piggy is a feminist icon, and she said it would be so funny if Miss Piggy got canceled. Now, that is not the plot, necessarily, but it got the wheels turning.""
+}"
+art_160092fab1ba,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,unclear,uncertain,0.0,Заголовок и метаданные не содержат информации о культуре отмены,2026-12-02T14:47:14,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""unclear"",
+  ""is_cancellation"": ""uncertain"",
+  ""confidence"": 0.0,
+  ""evidence"": ""Заголовок и метаданные не содержат информации о культуре отмены""
+}"
+art_9b0948ddec7d,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,unclear,uncertain,0.0,"Заголовок и текст недоступны, информация недостаточна для анализа",2026-12-02T14:47:14,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""unclear"",
+  ""is_cancellation"": ""uncertain"",
+  ""confidence"": 0.0,
+  ""evidence"": ""Заголовок и текст недоступны, информация недостаточна для анализа""
+}"
+art_aabe75d1a1f3,mistralai/mistral-small-3.2-24b-instruct,ok,,,unclear,unclear,,unclear,uncertain,0.0,Заголовок и метаданные не содержат информации о культуре отмены,2026-12-02T14:47:16,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""unclear"",
+  ""is_cancellation"": ""uncertain"",
+  ""confidence"": 0.0,
+  ""evidence"": ""Заголовок и метаданные не содержат информации о культуре отмены""
+}"
+art_bf211f225f23,mistralai/mistral-small-3.2-24b-instruct,ok,,Jennifer Lawrence,person,unclear,,neutral,no,0.8,Jennifer Lawrence shares update on Miss Piggy film : We have a first draft,2026-12-02T14:47:16,"{
+  ""subject"": ""Jennifer Lawrence"",
+  ""category"": ""person"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Jennifer Lawrence shares update on Miss Piggy film : We have a first draft""
+}"
+art_13e350b78f51,mistralai/mistral-small-3.2-24b-instruct,ok,,"Jennifer Lawrence, Emma Stone, Miss Piggy movie",cultural_work,public_debate,discussion about the concept of Miss Piggy getting canceled,neutral,no,0.8,"Miss Piggy is a feminist icon, and she said it would be so funny if Miss Piggy got canceled. Now, that is not the plot, necessarily, but it got the wheels turning.",2026-12-02T14:46:26,"{
+  ""subject"": ""Jennifer Lawrence, Emma Stone, Miss Piggy movie"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""discussion about the concept of Miss Piggy getting canceled"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Miss Piggy is a feminist icon, and she said it would be so funny if Miss Piggy got canceled. Now, that is not the plot, necessarily, but it got the wheels turning.""
+}"
+art_d745a0929103,mistralai/mistral-small-3.2-24b-instruct,ok,,Mike Huckabee and eSpired,unclear,public_debate,controversial $8 million contract for conservative civics curriculum,negative,no,0.8,"The article criticizes the lack of transparency and the conservative bias of the curriculum, but does not call for boycott or removal.",2026-12-02T14:46:27,"{
+  ""subject"": ""Mike Huckabee and eSpired"",
+  ""category"": ""person|company"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""controversial $8 million contract for conservative civics curriculum"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The article criticizes the lack of transparency and the conservative bias of the curriculum, but does not call for boycott or removal.""
+}"
+art_2af9f1005e67,mistralai/mistral-small-3.2-24b-instruct,ok,,Melania: The Series,cultural_work,backlash,negative review and criticism of the series,negative,no,0.8,"The article describes the series as 'a bloodless, instantly dated travelogue of power' and criticizes it for being 'weirdly affectless and without insight'.",2026-12-02T14:46:27,"{
+  ""subject"": ""Melania: The Series"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""negative review and criticism of the series"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The article describes the series as 'a bloodless, instantly dated travelogue of power' and criticizes it for being 'weirdly affectless and without insight'.""
+}"
+art_7e87bd0d609b,mistralai/mistral-small-3.2-24b-instruct,ok,,Canadian universities in Alberta,organization,public_debate,restrictions on making political statements under new legislation,neutral,no,0.9,"The legislation comes against the backdrop of intense international debate over universities' responses to the war in Gaza, campus protests and whether academic institutions should issue statements on contentious political and social issues.",2026-12-02T14:46:29,"{
+  ""subject"": ""Canadian universities in Alberta"",
+  ""category"": ""organization"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""restrictions on making political statements under new legislation"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The legislation comes against the backdrop of intense international debate over universities' responses to the war in Gaza, campus protests and whether academic institutions should issue statements on contentious political and social issues.""
+}"
+art_107a6182fbd9,mistralai/mistral-small-3.2-24b-instruct,ok,,Ann Widdecombe,person,unclear,memorial service and celebration of her life and contributions,positive,no,1.0,The service was to 'pay tribute to Aunt Ann' and 'celebrate and thank God for a life well lived.',2026-12-02T14:46:32,"{
+  ""subject"": ""Ann Widdecombe"",
+  ""category"": ""person"",
+  ""event_type"": ""tribute"",
+  ""reason"": ""memorial service and celebration of her life and contributions"",
+  ""tone"": ""positive"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 1.0,
+  ""evidence"": ""The service was to 'pay tribute to Aunt Ann' and 'celebrate and thank God for a life well lived.'""
+}"
+art_0114b5089c9f,mistralai/mistral-small-3.2-24b-instruct,ok,,Charlie Sheen and Rob Lowe,person,public_apology,Charlie Sheen apologized for past unkind and unfair comments about Rob Lowe,positive,no,0.9,Sheen apologized for the 'unkind and unfair' things he said about Lowe and Lowe forgave him and said he prayed for Sheen.,2026-12-02T14:46:32,"{
+  ""subject"": ""Charlie Sheen and Rob Lowe"",
+  ""category"": ""person"",
+  ""event_type"": ""public_apology"",
+  ""reason"": ""Charlie Sheen apologized for past unkind and unfair comments about Rob Lowe"",
+  ""tone"": ""positive"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Sheen apologized for the 'unkind and unfair' things he said about Lowe and Lowe forgave him and said he prayed for Sheen.""
+}"
+art_bbd4db77dc41,mistralai/mistral-small-3.2-24b-instruct,ok,,Charlie Sheen and Rob Lowe,person,public_apology,Charlie Sheen apologized for past unkind and unfair comments about Rob Lowe,positive,no,0.8,Sheen apologized for the 'unkind and unfair' things he said about Lowe and Lowe forgave him and said he prayed for Sheen.,2026-12-02T14:46:33,"{
+  ""subject"": ""Charlie Sheen and Rob Lowe"",
+  ""category"": ""person"",
+  ""event_type"": ""public_apology"",
+  ""reason"": ""Charlie Sheen apologized for past unkind and unfair comments about Rob Lowe"",
+  ""tone"": ""positive"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Sheen apologized for the 'unkind and unfair' things he said about Lowe and Lowe forgave him and said he prayed for Sheen.""
+}"
+art_bbae600fa520,mistralai/mistral-small-3.2-24b-instruct,ok,,professors,person,public_debate,"promotion of academic freedom, free speech, and conservative principles",positive,no,0.9,"The Professors of Principle series will spotlight scholars who courageously champion academic freedom, free speech, open inquiry, traditional values, objective scholarship, and conservative or liberty-minded principles.",2026-12-02T14:46:33,"{
+  ""subject"": ""professors"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""promotion of academic freedom, free speech, and conservative principles"",
+  ""tone"": ""positive"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The Professors of Principle series will spotlight scholars who courageously champion academic freedom, free speech, open inquiry, traditional values, objective scholarship, and conservative or liberty-minded principles.""
+}"
+art_91004f2b5cf4,mistralai/mistral-small-3.2-24b-instruct,ok,,John Wayne,person,removal,racist and bigoted remarks in a 1971 interview,negative,yes,0.9,"The five-member Orange County Board of Supervisors voted along party lines on Tuesday to begin the process of removing actor John Wayne’s name from an airport in Santa Ana, California.",2026-12-02T14:46:34,"{
+  ""subject"": ""John Wayne"",
+  ""category"": ""person"",
+  ""event_type"": ""removal"",
+  ""reason"": ""racist and bigoted remarks in a 1971 interview"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The five-member Orange County Board of Supervisors voted along party lines on Tuesday to begin the process of removing actor John Wayne’s name from an airport in Santa Ana, California.""
+}"
+art_4b19536c82ee,mistralai/mistral-small-3.2-24b-instruct,ok,,John Wayne,person,removal,racist comments made in a 1971 interview,negative,yes,0.9,Orange County supervisors have now voted to rename John Wayne Airport as Orange County Airport.,2026-12-02T14:46:34,"{
+  ""subject"": ""John Wayne"",
+  ""category"": ""person"",
+  ""event_type"": ""removal"",
+  ""reason"": ""racist comments made in a 1971 interview"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Orange County supervisors have now voted to rename John Wayne Airport as Orange County Airport.""
+}"
+art_7d8902ae0450,mistralai/mistral-small-3.2-24b-instruct,ok,,Dave Chappelle,person,backlash,controversial joke about the death of conservative activist Charlie Kirk,negative,no,0.8,"journalist Nicholas Ballasy approached Chappelle to address comments made during his recent performance at Madison Square Garden. During the routine, Chappelle joked that he felt better following Kirk’s assassination in September 2025. Unauthorized footage of the performance made its way to social media. It quickly drew criticism from conservative personalities, including Elon Musk and Piers Morgan.",2026-12-02T14:46:34,"{
+  ""subject"": ""Dave Chappelle"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""controversial joke about the death of conservative activist Charlie Kirk"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""journalist Nicholas Ballasy approached Chappelle to address comments made during his recent performance at Madison Square Garden. During the routine, Chappelle joked that he felt better following Kirk’s assassination in September 2025. Unauthorized footage of the performance made its way to social media. It quickly drew criticism from conservative personalities, including Elon Musk and Piers Morgan.""
+}"
+art_f4ce5d6e15cf,mistralai/mistral-small-3.2-24b-instruct,ok,,Dave Chappelle,person,public_debate,controversial joke about the death of conservative activist Charlie Kirk,negative,no,0.8,Chappelle is challenging the circumstances surrounding the outrage itself and questioning how people could properly assess a comedy routine they hadn’t personally witnessed.,2026-12-02T14:46:36,"{
+  ""subject"": ""Dave Chappelle"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""controversial joke about the death of conservative activist Charlie Kirk"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Chappelle is challenging the circumstances surrounding the outrage itself and questioning how people could properly assess a comedy routine they hadn’t personally witnessed.""
+}"
+art_365a26e7a295,mistralai/mistral-small-3.2-24b-instruct,ok,,John Wayne Airport,organization,removal,"derogatory comments about Black, Native American and gay people",negative,yes,0.9,"Officials in Orange County, California, voted Tuesday to rename John Wayne Airport after renewed scrutiny over the film legend’s derogatory comments about Black, Native American and gay people.",2026-12-02T14:46:37,"{
+  ""subject"": ""John Wayne Airport"",
+  ""category"": ""organization"",
+  ""event_type"": ""removal"",
+  ""reason"": ""derogatory comments about Black, Native American and gay people"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Officials in Orange County, California, voted Tuesday to rename John Wayne Airport after renewed scrutiny over the film legend’s derogatory comments about Black, Native American and gay people.""
+}"

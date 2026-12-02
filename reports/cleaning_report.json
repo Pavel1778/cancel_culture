@@ -1,0 +1,21 @@
+{
+  "input_rows": 100,
+  "dropped_short_title": 0,
+  "dropped_bad_url": 0,
+  "dropped_duplicate_url": 0,
+  "dropped_duplicate_title_source": 9,
+  "dropped_no_seen_date": 0,
+  "dropped_other_language": 10,
+  "output_rows": 81,
+  "text_status_counts": {
+    "full_text": 70,
+    "blocked": 4,
+    "not_found": 4,
+    "short_text": 1,
+    "http_429": 1,
+    "title_only": 1
+  },
+  "case_counts": {
+    "cancel_culture": 81
+  }
+}
