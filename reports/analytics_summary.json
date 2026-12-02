@@ -1,0 +1,246 @@
+{
+  "total_articles": 81,
+  "comparable_articles": 81,
+  "incomplete_articles": 0,
+  "articles_by_case": {
+    "Общий дискурс («cancel culture»)": 81
+  },
+  "text_status": {
+    "full_text": 70,
+    "blocked": 4,
+    "not_found": 4,
+    "short_text": 1,
+    "http_429": 1,
+    "title_only": 1
+  },
+  "sources_unique": 66,
+  "countries_unique": 8,
+  "date_min": "2026-09-28 16:45:00",
+  "date_max": "2026-12-02 06:30:00",
+  "days_covered": 28,
+  "daily_counts": [
+    {
+      "seen_day": "2026-09-28",
+      "publications": 1
+    },
+    {
+      "seen_day": "2026-09-29",
+      "publications": 5
+    },
+    {
+      "seen_day": "2026-09-30",
+      "publications": 1
+    },
+    {
+      "seen_day": "2026-10-01",
+      "publications": 7
+    },
+    {
+      "seen_day": "2026-10-15",
+      "publications": 2
+    },
+    {
+      "seen_day": "2026-10-16",
+      "publications": 6
+    },
+    {
+      "seen_day": "2026-10-17",
+      "publications": 4
+    },
+    {
+      "seen_day": "2026-10-18",
+      "publications": 1
+    },
+    {
+      "seen_day": "2026-10-19",
+      "publications": 2
+    },
+    {
+      "seen_day": "2026-10-20",
+      "publications": 5
+    },
+    {
+      "seen_day": "2026-10-21",
+      "publications": 6
+    },
+    {
+      "seen_day": "2026-10-22",
+      "publications": 5
+    },
+    {
+      "seen_day": "2026-10-23",
+      "publications": 3
+    },
+    {
+      "seen_day": "2026-10-24",
+      "publications": 2
+    },
+    {
+      "seen_day": "2026-10-25",
+      "publications": 1
+    },
+    {
+      "seen_day": "2026-11-06",
+      "publications": 4
+    },
+    {
+      "seen_day": "2026-11-07",
+      "publications": 2
+    },
+    {
+      "seen_day": "2026-11-08",
+      "publications": 1
+    },
+    {
+      "seen_day": "2026-11-11",
+      "publications": 1
+    },
+    {
+      "seen_day": "2026-11-20",
+      "publications": 3
+    },
+    {
+      "seen_day": "2026-11-21",
+      "publications": 7
+    },
+    {
+      "seen_day": "2026-11-24",
+      "publications": 1
+    },
+    {
+      "seen_day": "2026-11-25",
+      "publications": 2
+    },
+    {
+      "seen_day": "2026-11-26",
+      "publications": 1
+    },
+    {
+      "seen_day": "2026-11-27",
+      "publications": 1
+    },
+    {
+      "seen_day": "2026-11-28",
+      "publications": 1
+    },
+    {
+      "seen_day": "2026-11-30",
+      "publications": 1
+    },
+    {
+      "seen_day": "2026-12-02",
+      "publications": 5
+    }
+  ],
+  "weekly_counts": [
+    {
+      "seen_week": "2026-09-28/2026-10-04",
+      "publications": 14
+    },
+    {
+      "seen_week": "2026-10-12/2026-10-18",
+      "publications": 13
+    },
+    {
+      "seen_week": "2026-10-19/2026-10-25",
+      "publications": 24
+    },
+    {
+      "seen_week": "2026-11-02/2026-11-08",
+      "publications": 7
+    },
+    {
+      "seen_week": "2026-11-09/2026-11-15",
+      "publications": 1
+    },
+    {
+      "seen_week": "2026-11-16/2026-11-22",
+      "publications": 10
+    },
+    {
+      "seen_week": "2026-11-23/2026-11-29",
+      "publications": 6
+    },
+    {
+      "seen_week": "2026-11-30/2026-12-06",
+      "publications": 6
+    }
+  ],
+  "category_distribution_model_a": {
+    "person": 32,
+    "other": 17,
+    "unclear": 11,
+    "cultural_work": 9,
+    "organization": 5,
+    "government": 4,
+    "company": 3
+  },
+  "category_distribution_model_b": {
+    "person": 37,
+    "unclear": 18,
+    "organization": 10,
+    "cultural_work": 7,
+    "company": 5,
+    "government": 2,
+    "media": 2
+  },
+  "tone_distribution_model_a": {
+    "negative": 55,
+    "neutral": 17,
+    "unclear": 6,
+    "positive": 3
+  },
+  "tone_distribution_model_b": {
+    "negative": 46,
+    "neutral": 27,
+    "unclear": 4,
+    "positive": 4
+  },
+  "cancellation_share_model_a_pct": 49.4,
+  "cancellation_share_model_b_pct": 21.0,
+  "cancellation_both_yes_pct": 21.0,
+  "cancellation_yes_count_a": 40,
+  "cancellation_yes_count_b": 17,
+  "cancellation_both_yes_count": 17,
+  "uncertain_articles": 8,
+  "top_sources": {
+    "foxnews.com": 4,
+    "thecollegefix.com": 3,
+    "theepochtimes.com": 2,
+    "boredpanda.com": 2,
+    "hotair.com": 2,
+    "calgarysun.com": 2,
+    "zerohedge.com": 2,
+    "breitbart.com": 2,
+    "afr.net": 2,
+    "jonathanturley.org": 2
+  },
+  "confidence": {
+    "model_a_mean": 0.588,
+    "model_b_mean": 0.706,
+    "model_a_median": 0.8,
+    "model_b_median": 0.8,
+    "model_a_std": 0.409,
+    "model_b_std": 0.286,
+    "model_a_p25_p75": [
+      0.0,
+      0.9
+    ],
+    "model_b_p25_p75": [
+      0.7,
+      0.8
+    ]
+  },
+  "agreement": {
+    "comparable_articles": 81,
+    "category_agreement_pct": 63.0,
+    "tone_agreement_pct": 80.2,
+    "cancellation_agreement_pct": 70.4,
+    "full_agreement_pct": 35.8,
+    "partial_agreement_pct": 64.2,
+    "no_agreement_pct": 0.0,
+    "full_agreement_count": 29,
+    "partial_agreement_count": 52,
+    "no_agreement_count": 0
+  }
+}

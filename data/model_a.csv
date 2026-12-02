@@ -1,0 +1,811 @@
+﻿article_id,model,status,error,subject,category,event_type,reason,tone,is_cancellation,confidence,evidence,classified_at,raw_response
+art_8e07bb147048,openai/gpt-4o-mini,ok,,Last Ditch Bar and Arts Venue,company,backlash,relaxation of mask policy perceived as pandering to capitalism and white supremacy,negative,yes,0.8,A passionate faction in the Last Ditch community didn’t think it was at all reasonable. Those patrons thought it was a 'pander' to 'capitalism and white supremacy.',2026-12-02T14:43:31,"{
+  ""subject"": ""Last Ditch Bar and Arts Venue"",
+  ""category"": ""company"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""relaxation of mask policy perceived as pandering to capitalism and white supremacy"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""A passionate faction in the Last Ditch community didn’t think it was at all reasonable. Those patrons thought it was a 'pander' to 'capitalism and white supremacy.'""
+}"
+art_de1e3c5332ea,openai/gpt-4o-mini,ok,,"Huw Edwards, Rolf Harris",person,backlash,exposure of hidden abusive behaviors,negative,yes,0.8,"The same pattern emerged with Huw Edwards... and with Rolf Harris, whose image as a warm-hearted entertainer concealed years of abuse.",2026-12-02T14:43:40,"{
+  ""subject"": ""Huw Edwards, Rolf Harris"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""exposure of hidden abusive behaviors"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The same pattern emerged with Huw Edwards... and with Rolf Harris, whose image as a warm-hearted entertainer concealed years of abuse.""
+}"
+art_a7b9ba1e5ded,openai/gpt-4o-mini,ok,,Enes Kanter,person,public_debate,controversial demand from WNBA players,negative,uncertain,0.0,controversial demand from 217 WNBA players,2026-12-02T14:47:05,"{
+  ""subject"": ""Enes Kanter"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""controversial demand from WNBA players"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""uncertain"",
+  ""confidence"": 0.0,
+  ""evidence"": ""controversial demand from 217 WNBA players""
+}"
+art_e6ec010950a8,openai/gpt-4o-mini,ok,,,unclear,unclear,,unclear,no,0.0,,2026-12-02T14:47:05,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""unclear"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_f34d4c3643e9,openai/gpt-4o-mini,ok,,Corgi,company,backlash,CEO's controversial message about dog care,negative,yes,0.8,"Laqua's message included threats of firing for not taking the dog outside, which sparked negative reactions.",2026-12-02T14:43:40,"{
+  ""subject"": ""Corgi"",
+  ""category"": ""company"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""CEO's controversial message about dog care"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Laqua's message included threats of firing for not taking the dog outside, which sparked negative reactions.""
+}"
+art_8125d54b4ac6,openai/gpt-4o-mini,ok,,,unclear,unclear,,negative,no,0.0,The article discusses concerns about the impact of a female majority in various fields but does not mention any public boycott or calls for exclusion.,2026-12-02T14:43:40,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""The article discusses concerns about the impact of a female majority in various fields but does not mention any public boycott or calls for exclusion.""
+}"
+art_21a13f02260e,openai/gpt-4o-mini,ok,,George Mitchell,person,removal,ties to sex offender Jeffrey Epstein,negative,yes,1.0,The University of Maine will strip former Senator George Mitchell’s name off of campus buildings and a scholarship due to his ties to sex offender and financier Jeffrey Epstein.,2026-12-02T14:43:40,"{
+  ""subject"": ""George Mitchell"",
+  ""category"": ""person"",
+  ""event_type"": ""removal"",
+  ""reason"": ""ties to sex offender Jeffrey Epstein"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 1.0,
+  ""evidence"": ""The University of Maine will strip former Senator George Mitchell’s name off of campus buildings and a scholarship due to his ties to sex offender and financier Jeffrey Epstein.""
+}"
+art_d4007ee8f3d1,openai/gpt-4o-mini,ok,,Seth Michael Day and Heather Thompson Day,person,backlash,facing child abuse charges,negative,yes,0.9,The dangers of a relational cancel culture are a timely one.,2026-12-02T14:43:42,"{
+  ""subject"": ""Seth Michael Day and Heather Thompson Day"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""facing child abuse charges"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The dangers of a relational cancel culture are a timely one.""
+}"
+art_0b62cd1045ed,openai/gpt-4o-mini,ok,,Ansel Elgort,person,backlash,MeToo allegations,negative,yes,0.8,Ansel Elgort was once thrown into the spotlight of some MeToo allegations that were pretty serious.,2026-12-02T14:43:43,"{
+  ""subject"": ""Ansel Elgort"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""MeToo allegations"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Ansel Elgort was once thrown into the spotlight of some MeToo allegations that were pretty serious.""
+}"
+art_ad8e77858bb8,openai/gpt-4o-mini,ok,,,other,public_debate,"обсуждение скандалов, которые не получили должного внимания",negative,no,0.0,"статья обсуждает скандалы, которые должны были вызвать общественное осуждение, но этого не произошло",2026-12-02T14:43:43,"{
+  ""subject"": null,
+  ""category"": ""other"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""обсуждение скандалов, которые не получили должного внимания"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""статья обсуждает скандалы, которые должны были вызвать общественное осуждение, но этого не произошло""
+}"
+art_6e40ad3c3d11,openai/gpt-4o-mini,ok,,Foo Fighters,other,unclear,,negative,no,0.0,The article discusses various scandals and the dynamics of cancel culture but does not indicate any specific public boycott or cancellation of Foo Fighters.,2026-12-02T14:43:43,"{
+  ""subject"": ""Foo Fighters"",
+  ""category"": ""other"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""The article discusses various scandals and the dynamics of cancel culture but does not indicate any specific public boycott or cancellation of Foo Fighters.""
+}"
+art_cead430cde0d,openai/gpt-4o-mini,ok,,Ye,person,unclear,controversial statements regarding Adolf Hitler and his use of Nazi symbols,negative,yes,0.9,"Gazprom Arena pulled the plug on August 24, citing concerns about Ye’s controversial statements regarding Adolf Hitler and his use of Nazi symbols.",2026-12-02T14:43:44,"{
+  ""subject"": ""Ye"",
+  ""category"": ""person"",
+  ""event_type"": ""cancellation"",
+  ""reason"": ""controversial statements regarding Adolf Hitler and his use of Nazi symbols"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Gazprom Arena pulled the plug on August 24, citing concerns about Ye’s controversial statements regarding Adolf Hitler and his use of Nazi symbols.""
+}"
+art_4ba60a800dc7,openai/gpt-4o-mini,ok,,Chief Justice John Roberts,person,boycott,protests against his presence and decisions,negative,yes,0.9,"Neighbors have taken to the water to protest him. Calling themselves 'kayak-tivists,' they form flotillas facing his island home, holding waterproof signs conveying their disappointment.",2026-12-02T14:43:45,"{
+  ""subject"": ""Chief Justice John Roberts"",
+  ""category"": ""person"",
+  ""event_type"": ""boycott"",
+  ""reason"": ""protests against his presence and decisions"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Neighbors have taken to the water to protest him. Calling themselves 'kayak-tivists,' they form flotillas facing his island home, holding waterproof signs conveying their disappointment.""
+}"
+art_891cc9b073d9,openai/gpt-4o-mini,ok,,,other,public_debate,,neutral,no,0.0,KZMU hosted a forum on Sept. 28 with the candidates in all five contested races on Grand County’s Nov. 3 ballot.,2026-12-02T14:43:45,"{
+  ""subject"": null,
+  ""category"": ""other"",
+  ""event_type"": ""public_debate"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""KZMU hosted a forum on Sept. 28 with the candidates in all five contested races on Grand County’s Nov. 3 ballot.""
+}"
+art_2b7f824d3169,openai/gpt-4o-mini,ok,,separatists,other,public_debate,concerns about separatists within the UCP,negative,no,0.8,Kenney believes the separatists didn’t want to get their butts kicked running for a separatist party so they decided to turn the UCP into a separatist party.,2026-12-02T14:43:45,"{
+  ""subject"": ""separatists"",
+  ""category"": ""other"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""concerns about separatists within the UCP"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Kenney believes the separatists didn’t want to get their butts kicked running for a separatist party so they decided to turn the UCP into a separatist party.""
+}"
+art_02c17ba12f22,openai/gpt-4o-mini,ok,,separatists,other,public_debate,concerns about separatists within the UCP party,negative,no,0.8,"Kenney advocates a purge of separatists from the UCP after the referendum vote because, as he puts it: 'There clearly is a problem.'",2026-12-02T14:43:46,"{
+  ""subject"": ""separatists"",
+  ""category"": ""other"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""concerns about separatists within the UCP party"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Kenney advocates a purge of separatists from the UCP after the referendum vote because, as he puts it: 'There clearly is a problem.'""
+}"
+art_4ec5224de1cf,openai/gpt-4o-mini,ok,,religious groups,other,boycott,discrimination against conservative political and religious groups,negative,yes,0.9,"the investigation confirmed that religious groups were singled out for stances on abortion, LGBTQ issues, religious persecution, and other social issues",2026-12-02T14:43:47,"{
+  ""subject"": ""religious groups"",
+  ""category"": ""other"",
+  ""event_type"": ""boycott"",
+  ""reason"": ""discrimination against conservative political and religious groups"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""the investigation confirmed that religious groups were singled out for stances on abortion, LGBTQ issues, religious persecution, and other social issues""
+}"
+art_e4bbe26df877,openai/gpt-4o-mini,ok,,Shane Gillis,person,backlash,Gillis' jokes about modern women and their behavior,negative,yes,0.9,"In response, liberal women (and their beta male counterparts) are raging across social media while their cohorts in the mainstream media publish endless attacks against Shane Gillis.",2026-12-02T14:43:47,"{
+  ""subject"": ""Shane Gillis"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""Gillis' jokes about modern women and their behavior"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""In response, liberal women (and their beta male counterparts) are raging across social media while their cohorts in the mainstream media publish endless attacks against Shane Gillis.""
+}"
+art_da81d0e3fba0,openai/gpt-4o-mini,ok,,Cambridge University Free Speech Society,organization,public_debate,allegations of a free speech problem at Cambridge,negative,no,0.8,CUFSS aims to fight against Cambridge’s alleged 'free speech problem' and has faced criticism from the University of Cambridge Greens.,2026-12-02T14:43:48,"{
+  ""subject"": ""Cambridge University Free Speech Society"",
+  ""category"": ""organization"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""allegations of a free speech problem at Cambridge"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""CUFSS aims to fight against Cambridge’s alleged 'free speech problem' and has faced criticism from the University of Cambridge Greens.""
+}"
+art_1ca7907a45e2,openai/gpt-4o-mini,ok,,data center projects,other,backlash,community opposition to data center projects,negative,yes,0.9,opposition blocked or delayed about $130 billion in data center projects in the first three months of 2026,2026-12-02T14:43:49,"{
+  ""subject"": ""data center projects"",
+  ""category"": ""other"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""community opposition to data center projects"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""opposition blocked or delayed about $130 billion in data center projects in the first three months of 2026""
+}"
+art_4caefba44a93,openai/gpt-4o-mini,ok,,Columbia Open Discourse Alliance,organization,unclear,backlash from op-ed on Cornell rape case,negative,yes,1.0,"The Columbia Open Discourse Alliance, a student 'free speech and open dialogue' group, announced the decision to cancel",2026-12-02T14:43:49,"{
+  ""subject"": ""Columbia Open Discourse Alliance"",
+  ""category"": ""organization"",
+  ""event_type"": ""cancellation"",
+  ""reason"": ""backlash from op-ed on Cornell rape case"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 1.0,
+  ""evidence"": ""The Columbia Open Discourse Alliance, a student 'free speech and open dialogue' group, announced the decision to cancel""
+}"
+art_2f1a0e016339,openai/gpt-4o-mini,ok,,консервативные и христианские группы,other,boycott,политические взгляды и религиозные убеждения,negative,yes,1.0,Many of America’s biggest banks waged a cancel culture war against conservatives and Christian groups over their politics and religious beliefs,2026-12-02T14:43:49,"{
+  ""subject"": ""консервативные и христианские группы"",
+  ""category"": ""other"",
+  ""event_type"": ""boycott"",
+  ""reason"": ""политические взгляды и религиозные убеждения"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 1.0,
+  ""evidence"": ""Many of America’s biggest banks waged a cancel culture war against conservatives and Christian groups over their politics and religious beliefs""
+}"
+art_3b91340ae675,openai/gpt-4o-mini,ok,,,unclear,unclear,,neutral,no,0.0,,2026-12-02T14:43:50,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_7a0da084b559,openai/gpt-4o-mini,ok,,,government,public_debate,,neutral,no,0.0,,2026-12-02T14:43:51,"{
+  ""subject"": null,
+  ""category"": ""government"",
+  ""event_type"": ""public_debate"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_93cf8bb92422,openai/gpt-4o-mini,ok,,,other,unclear,,neutral,no,0.0,,2026-12-02T14:43:51,"{
+  ""subject"": null,
+  ""category"": ""other"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_c4b2ffbd6907,openai/gpt-4o-mini,ok,,Shane Gillis,person,backlash,anti-Asian jokes and comments about women,negative,yes,0.9,"Gillis, who was announced as an incoming 'SNL' cast member in 2019 before getting canceled almost immediately for some anti-Asian jokes.",2026-12-02T14:43:52,"{
+  ""subject"": ""Shane Gillis"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""anti-Asian jokes and comments about women"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Gillis, who was announced as an incoming 'SNL' cast member in 2019 before getting canceled almost immediately for some anti-Asian jokes.""
+}"
+art_27871c32deb1,openai/gpt-4o-mini,ok,,,cultural_work,unclear,,neutral,no,0.0,,2026-12-02T14:43:52,"{
+  ""subject"": null,
+  ""category"": ""cultural_work"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_dfccf445589d,openai/gpt-4o-mini,ok,,J.K. Rowling,person,backlash,поддержка прав женщин против трансгендерного движения,negative,yes,0.9,"The Rainbow Mafia is still after famed author J.K. Rowling , who has become one of the leading voices on the planet defending the rights of women against men who pretend to be women.",2026-12-02T14:43:53,"{
+  ""subject"": ""J.K. Rowling"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""поддержка прав женщин против трансгендерного движения"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The Rainbow Mafia is still after famed author J.K. Rowling , who has become one of the leading voices on the planet defending the rights of women against men who pretend to be women.""
+}"
+art_d7c3fef48c84,openai/gpt-4o-mini,ok,,Jenny Gilruth,person,backlash,criticism of her speech regarding LGBT issues and right-wing parties,negative,no,0.8,"the speech that really got my attention, though, was the one by Mr Swinney’s deputy Jenny Gilruth.",2026-12-02T14:43:53,"{
+  ""subject"": ""Jenny Gilruth"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""criticism of her speech regarding LGBT issues and right-wing parties"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""the speech that really got my attention, though, was the one by Mr Swinney’s deputy Jenny Gilruth.""
+}"
+art_20d55b57a925,openai/gpt-4o-mini,ok,,Biden administration,government,backlash,censorship of free speech and misinformation control,negative,yes,0.9,"The documents show an administration consumed by its campaign against what it termed ‘misinformation,’ potentially at the expense of other priorities, and intent on controlling what Americans could say.",2026-12-02T14:43:54,"{
+  ""subject"": ""Biden administration"",
+  ""category"": ""government"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""censorship of free speech and misinformation control"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The documents show an administration consumed by its campaign against what it termed ‘misinformation,’ potentially at the expense of other priorities, and intent on controlling what Americans could say.""
+}"
+art_031f32b644df,openai/gpt-4o-mini,ok,,Biden administration,government,backlash,attempts to control health information and censor social media content,negative,yes,0.9,Murthy's suggested answer was that it was actually the opposite of cancel culture.,2026-12-02T14:43:54,"{
+  ""subject"": ""Biden administration"",
+  ""category"": ""government"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""attempts to control health information and censor social media content"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Murthy's suggested answer was that it was actually the opposite of cancel culture.""
+}"
+art_53c63a9c75c7,openai/gpt-4o-mini,ok,,,other,public_debate,обсуждение определения свободы слова и ненавистной речи,negative,no,0.0,"в статье обсуждается, как студенты колледжей считают, что физическое насилие может быть оправдано для остановки 'ненавистной речи'",2026-12-02T14:43:55,"{
+  ""subject"": null,
+  ""category"": ""other"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""обсуждение определения свободы слова и ненавистной речи"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""в статье обсуждается, как студенты колледжей считают, что физическое насилие может быть оправдано для остановки 'ненавистной речи'""
+}"
+art_fdf8021e9bda,openai/gpt-4o-mini,ok,,,other,unclear,,neutral,no,0.0,,2026-12-02T14:43:55,"{
+  ""subject"": null,
+  ""category"": ""other"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_fdde2628340a,openai/gpt-4o-mini,ok,,Apu,cultural_work,public_apology,accusations of racist stereotyping,negative,yes,0.9,The pressure that produced the apology originated with Kondabolu's 2017 documentary The Problem With Apu.,2026-12-02T14:43:57,"{
+  ""subject"": ""Apu"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""public_apology"",
+  ""reason"": ""accusations of racist stereotyping"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The pressure that produced the apology originated with Kondabolu's 2017 documentary The Problem With Apu.""
+}"
+art_0e839fb3f38f,openai/gpt-4o-mini,ok,,livres et dessins animés pour la jeunesse,cultural_work,boycott,actions des ultraconservateurs contre certains contenus,negative,yes,0.8,les ultraconservateurs à l'assaut des livres et des dessins animés,2026-12-02T14:47:05,"{
+  ""subject"": ""livres et dessins animés pour la jeunesse"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""boycott"",
+  ""reason"": ""actions des ultraconservateurs contre certains contenus"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""les ultraconservateurs à l'assaut des livres et des dessins animés""
+}"
+art_d40ef1761cef,openai/gpt-4o-mini,ok,,,unclear,unclear,,neutral,no,0.0,,2026-12-02T14:43:57,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_0fd6ab58a167,openai/gpt-4o-mini,ok,,Michael Tracey,person,dismissal,saying Jews pray to 'The Synagogue of Satan',negative,yes,1.0,Arizona Eye Doctor Fired After Saying Jews Pray To 'The Synagogue of Satan',2026-12-02T14:43:57,"{
+  ""subject"": ""Michael Tracey"",
+  ""category"": ""person"",
+  ""event_type"": ""dismissal"",
+  ""reason"": ""saying Jews pray to 'The Synagogue of Satan'"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 1.0,
+  ""evidence"": ""Arizona Eye Doctor Fired After Saying Jews Pray To 'The Synagogue of Satan'""
+}"
+art_ecff55317a65,openai/gpt-4o-mini,ok,,Cornell University faculty,organization,public_debate,ideological bias and lack of diversity,negative,no,0.8,"Cornell professors disrupt events, launch campaigns to fire the remaining conservative faculty, and foster a cancel campaign culture on campus.",2026-12-02T14:43:57,"{
+  ""subject"": ""Cornell University faculty"",
+  ""category"": ""organization"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""ideological bias and lack of diversity"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Cornell professors disrupt events, launch campaigns to fire the remaining conservative faculty, and foster a cancel campaign culture on campus.""
+}"
+art_1f76172a8e61,openai/gpt-4o-mini,ok,,Shane Gillis,person,backlash,mocked women at the gym during his SNL monologue,negative,yes,0.9,Comedian Shane Gillis sparked backlash after he mocked women at the gym during his 'Saturday Night Live' monologue.,2026-12-02T14:43:58,"{
+  ""subject"": ""Shane Gillis"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""mocked women at the gym during his SNL monologue"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Comedian Shane Gillis sparked backlash after he mocked women at the gym during his 'Saturday Night Live' monologue.""
+}"
+art_147537a0bf49,openai/gpt-4o-mini,ok,,Cornell University,organization,public_debate,ideological bias among faculty and lack of diversity,negative,yes,0.8,"Cornell professors disrupt events, launch campaigns to fire the remaining conservative faculty, and foster a cancel campaign culture on campus.",2026-12-02T14:43:59,"{
+  ""subject"": ""Cornell University"",
+  ""category"": ""organization"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""ideological bias among faculty and lack of diversity"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Cornell professors disrupt events, launch campaigns to fire the remaining conservative faculty, and foster a cancel campaign culture on campus.""
+}"
+art_ae6ab4d8fe25,openai/gpt-4o-mini,ok,,Sam Morril,person,public_debate,обсуждение культуры отмены и реакции на критику комиков,neutral,no,0.8,он отказался драматизировать предполагаемую отмену Дэйва Шапелла,2026-12-02T14:44:00,"{
+  ""subject"": ""Sam Morril"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""обсуждение культуры отмены и реакции на критику комиков"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""он отказался драматизировать предполагаемую отмену Дэйва Шапелла""
+}"
+art_655a74f572f5,openai/gpt-4o-mini,ok,,студентка,person,public_apology,негативная реакция на комментарий о возвращении в страну,negative,yes,0.9,The student has apologized and withdrawn from the University of St. Thomas.,2026-12-02T14:44:00,"{
+  ""subject"": ""студентка"",
+  ""category"": ""person"",
+  ""event_type"": ""public_apology"",
+  ""reason"": ""негативная реакция на комментарий о возвращении в страну"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The student has apologized and withdrawn from the University of St. Thomas.""
+}"
+art_be54727051cb,openai/gpt-4o-mini,ok,,,other,unclear,,neutral,no,0.0,,2026-12-02T14:44:01,"{
+  ""subject"": null,
+  ""category"": ""other"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_080fefc0e090,openai/gpt-4o-mini,ok,,Abdul El - Sayed,person,public_debate,призыв к отказу от поддержки мусульманской братии,negative,yes,0.7,Republicans ask Abdul El - Sayed to disavow the Muslim Brotherhood,2026-12-02T14:47:05,"{
+  ""subject"": ""Abdul El - Sayed"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""призыв к отказу от поддержки мусульманской братии"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.7,
+  ""evidence"": ""Republicans ask Abdul El - Sayed to disavow the Muslim Brotherhood""
+}"
+art_153581d61d7f,openai/gpt-4o-mini,ok,,Ali G,cultural_work,boycott,calls for a boycott of the new Ali G film,negative,yes,1.0,"There are 'calls for a boycott'. NewsCord, a media-monitoring platform, has asked readers to email cinema chains, 'asking each to leave the film off its screens'.",2026-12-02T14:44:02,"{
+  ""subject"": ""Ali G"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""boycott"",
+  ""reason"": ""calls for a boycott of the new Ali G film"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 1.0,
+  ""evidence"": ""There are 'calls for a boycott'. NewsCord, a media-monitoring platform, has asked readers to email cinema chains, 'asking each to leave the film off its screens'.""
+}"
+art_3b7497799c8b,openai/gpt-4o-mini,ok,,Simeon Brown,person,public_debate,involvement in clinical decisions on puberty blockers,negative,yes,0.9,I agree with this decision to get Simeon Brown out of the bloody Drs office!,2026-12-02T14:44:02,"{
+  ""subject"": ""Simeon Brown"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""involvement in clinical decisions on puberty blockers"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""I agree with this decision to get Simeon Brown out of the bloody Drs office!""
+}"
+art_b051c888ee0c,openai/gpt-4o-mini,ok,,Shane Gillis,person,backlash,controversial joke about women's gym attire,negative,yes,0.8,Gillis drew criticism from entertainment figures after joking during his opening monologue,2026-12-02T14:44:02,"{
+  ""subject"": ""Shane Gillis"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""controversial joke about women's gym attire"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Gillis drew criticism from entertainment figures after joking during his opening monologue""
+}"
+art_c685902767f7,openai/gpt-4o-mini,ok,,Sir John A. Macdonald,other,public_debate,призыв к обсуждению наследия и имени,neutral,no,0.0,I propose adding a name to the agenda that would energize the campaign and challenge the candidates and the citizens,2026-12-02T14:44:02,"{
+  ""subject"": ""Sir John A. Macdonald"",
+  ""category"": ""other"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""призыв к обсуждению наследия и имени"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""I propose adding a name to the agenda that would energize the campaign and challenge the candidates and the citizens""
+}"
+art_da534141a4c6,openai/gpt-4o-mini,ok,,Proposition NN,other,public_debate,разногласия по поводу Proposition NN и его влияния на финансирование образования,negative,no,0.0,Opponents argue the measure would erode the voter protections TABOR was built on.,2026-12-02T14:44:04,"{
+  ""subject"": ""Proposition NN"",
+  ""category"": ""other"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""разногласия по поводу Proposition NN и его влияния на финансирование образования"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""Opponents argue the measure would erode the voter protections TABOR was built on.""
+}"
+art_f9c0fa5446e8,openai/gpt-4o-mini,ok,,,unclear,unclear,,neutral,no,0.0,"The pair were talking about cancel culture in 2015, years before the term entered the lexicon.",2026-12-02T14:44:04,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""The pair were talking about cancel culture in 2015, years before the term entered the lexicon.""
+}"
+art_3f555e91c681,openai/gpt-4o-mini,ok,,,unclear,unclear,,unclear,uncertain,0.0,,2026-12-02T14:47:06,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""unclear"",
+  ""is_cancellation"": ""uncertain"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_8c634cf715ff,openai/gpt-4o-mini,ok,,The New York Times,company,backlash,banning the opinions of half of America from its editorial pages,negative,yes,0.9,"Weiss said mere criticism is 'kosher,' it's the word that journalists do. 'What cancel culture is about is not criticism. It is about punishment. It is about making a person radioactive. It is about taking away their job.'",2026-12-02T14:44:04,"{
+  ""subject"": ""The New York Times"",
+  ""category"": ""company"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""banning the opinions of half of America from its editorial pages"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Weiss said mere criticism is 'kosher,' it's the word that journalists do. 'What cancel culture is about is not criticism. It is about punishment. It is about making a person radioactive. It is about taking away their job.'""
+}"
+art_8ebac947d33c,openai/gpt-4o-mini,ok,,Canceling,cultural_work,public_debate,обсуждение вреда культуры отмены для свободы слова,negative,no,0.8,"Packed with data, news headlines, behind-the-scenes stories, and personal anecdotes, “Canceling” demonstrates the great harm done to the American republic when labels, social media mobs, and outright bans drive free speech from the public square.",2026-12-02T14:44:05,"{
+  ""subject"": ""Canceling"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""обсуждение вреда культуры отмены для свободы слова"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Packed with data, news headlines, behind-the-scenes stories, and personal anecdotes, “Canceling” demonstrates the great harm done to the American republic when labels, social media mobs, and outright bans drive free speech from the public square.""
+}"
+art_c27a8e49a807,openai/gpt-4o-mini,ok,,,other,unclear,,neutral,no,0.0,"The article discusses the midterm elections and suggests a cease-fire from political arguments during Thanksgiving, but does not indicate any public boycott or cancellation.",2026-12-02T14:44:06,"{
+  ""subject"": null,
+  ""category"": ""other"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""The article discusses the midterm elections and suggests a cease-fire from political arguments during Thanksgiving, but does not indicate any public boycott or cancellation.""
+}"
+art_4581dd14b01c,openai/gpt-4o-mini,ok,,Democrats,other,public_debate,discussion about revenge politics and exclusion practices,negative,no,0.8,"the problem with revenge is that it works directly against our individual well-being, our social unity and the prosperity of our country as a whole",2026-12-02T14:44:07,"{
+  ""subject"": ""Democrats"",
+  ""category"": ""other"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""discussion about revenge politics and exclusion practices"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""the problem with revenge is that it works directly against our individual well-being, our social unity and the prosperity of our country as a whole""
+}"
+art_7e3468cb28b5,openai/gpt-4o-mini,ok,,Donald Trump,person,backlash,disappointment with economic policies and foreign interventions,negative,yes,0.9,"young voters overwhelmingly turned their backs on Republicans on Tuesday, erasing the gains Trump had made in the 2024 presidential election",2026-12-02T14:44:07,"{
+  ""subject"": ""Donald Trump"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""disappointment with economic policies and foreign interventions"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""young voters overwhelmingly turned their backs on Republicans on Tuesday, erasing the gains Trump had made in the 2024 presidential election""
+}"
+art_83cee2f4569b,openai/gpt-4o-mini,ok,,Donald Trump,person,backlash,disappointment with economic policies and foreign interventions,negative,yes,0.9,"young voters overwhelmingly turned their backs on Republicans on Tuesday, erasing the gains Trump had made in the 2024 presidential election",2026-12-02T14:44:07,"{
+  ""subject"": ""Donald Trump"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""disappointment with economic policies and foreign interventions"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""young voters overwhelmingly turned their backs on Republicans on Tuesday, erasing the gains Trump had made in the 2024 presidential election""
+}"
+art_e7c123873cdb,openai/gpt-4o-mini,ok,,Helen Andrews,person,backlash,her claim about masculinity and cancel culture,negative,yes,0.8,Her claim was blunt: cancel culture is what women do when they reach critical mass,2026-12-02T14:44:06,"{
+  ""subject"": ""Helen Andrews"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""her claim about masculinity and cancel culture"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Her claim was blunt: cancel culture is what women do when they reach critical mass""
+}"
+art_a44c7e59ee2b,openai/gpt-4o-mini,ok,,Jennifer Welch and Angie Sullivan,person,backlash,cheerleading for assassinations,negative,yes,0.8,"Are Jennifer Welch and Angie Sullivan victims of cancel culture, or realizing the market reaction to cheerleading for assassinations?",2026-12-02T14:44:09,"{
+  ""subject"": ""Jennifer Welch and Angie Sullivan"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""cheerleading for assassinations"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Are Jennifer Welch and Angie Sullivan victims of cancel culture, or realizing the market reaction to cheerleading for assassinations?""
+}"
+art_ef94292891c1,openai/gpt-4o-mini,ok,,Canadian universities,organization,backlash,declining trust and self-censorship due to cancel culture,negative,yes,0.8,"While Canadian universities drown in cancel culture, identity quotas and self-censorship",2026-12-02T14:44:09,"{
+  ""subject"": ""Canadian universities"",
+  ""category"": ""organization"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""declining trust and self-censorship due to cancel culture"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""While Canadian universities drown in cancel culture, identity quotas and self-censorship""
+}"
+art_9ca8816832e1,openai/gpt-4o-mini,ok,,,unclear,unclear,,neutral,no,0.0,,2026-12-02T14:44:10,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_160a91c69ea2,openai/gpt-4o-mini,ok,,Wes Huff,person,boycott,plagiarism allegations,negative,yes,1.0,Peterson Academy announced it was no longer offering Huff’s course and Midwestern Baptist Theological Seminary ended its advertising partnership with him.,2026-12-02T14:44:08,"{
+  ""subject"": ""Wes Huff"",
+  ""category"": ""person"",
+  ""event_type"": ""boycott"",
+  ""reason"": ""plagiarism allegations"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 1.0,
+  ""evidence"": ""Peterson Academy announced it was no longer offering Huff’s course and Midwestern Baptist Theological Seminary ended its advertising partnership with him.""
+}"
+art_ac6fb5cef90e,openai/gpt-4o-mini,ok,,,unclear,unclear,,unclear,uncertain,0.0,,2026-12-02T14:47:06,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""unclear"",
+  ""is_cancellation"": ""uncertain"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_e459d803b0d5,openai/gpt-4o-mini,ok,,Miss Piggy,cultural_work,public_debate,обсуждение темы культуры отмены в контексте фильма,neutral,no,0.8,"Lawrence mentioned that the idea for the movie was sparked around cancel culture, discussing how Miss Piggy could be 'canceled'.",2026-12-02T14:44:11,"{
+  ""subject"": ""Miss Piggy"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""обсуждение темы культуры отмены в контексте фильма"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Lawrence mentioned that the idea for the movie was sparked around cancel culture, discussing how Miss Piggy could be 'canceled'.""
+}"
+art_160092fab1ba,openai/gpt-4o-mini,ok,,,unclear,unclear,,unclear,uncertain,0.0,,2026-12-02T14:47:07,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""unclear"",
+  ""is_cancellation"": ""uncertain"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_9b0948ddec7d,openai/gpt-4o-mini,ok,,,unclear,unclear,,unclear,uncertain,0.0,,2026-12-02T14:47:08,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""unclear"",
+  ""is_cancellation"": ""uncertain"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_aabe75d1a1f3,openai/gpt-4o-mini,ok,,,unclear,unclear,,unclear,uncertain,0.0,,2026-12-02T14:47:08,"{
+  ""subject"": null,
+  ""category"": ""unclear"",
+  ""event_type"": ""unclear"",
+  ""reason"": null,
+  ""tone"": ""unclear"",
+  ""is_cancellation"": ""uncertain"",
+  ""confidence"": 0.0,
+  ""evidence"": null
+}"
+art_bf211f225f23,openai/gpt-4o-mini,ok,,null,other,unclear,null,neutral,no,0.0,null,2026-12-02T14:47:08,"{
+  ""subject"": ""null"",
+  ""category"": ""other"",
+  ""event_type"": ""unclear"",
+  ""reason"": ""null"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""null""
+}"
+art_13e350b78f51,openai/gpt-4o-mini,ok,,Miss Piggy,cultural_work,public_debate,обсуждение темы культуры отмены в контексте фильма,neutral,no,0.8,"Lawrence описала, как идея о том, что 'Miss Piggy got canceled', вдохновила на создание фильма",2026-12-02T14:44:11,"{
+  ""subject"": ""Miss Piggy"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""обсуждение темы культуры отмены в контексте фильма"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Lawrence описала, как идея о том, что 'Miss Piggy got canceled', вдохновила на создание фильма""
+}"
+art_d745a0929103,openai/gpt-4o-mini,ok,,Mike Huckabee,person,public_debate,консервативный подход к обучению гражданским знаниям,negative,no,0.8,The curriculum is overtly conservative in its biases.,2026-12-02T14:44:12,"{
+  ""subject"": ""Mike Huckabee"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""консервативный подход к обучению гражданским знаниям"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The curriculum is overtly conservative in its biases.""
+}"
+art_2af9f1005e67,openai/gpt-4o-mini,ok,,Melania Trump,person,backlash,negative portrayal in the documentary series,negative,yes,0.8,"Detractors might call this propaganda, but that term would credit the show with the ability to stir emotion or impart a message.",2026-12-02T14:44:11,"{
+  ""subject"": ""Melania Trump"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""negative portrayal in the documentary series"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Detractors might call this propaganda, but that term would credit the show with the ability to stir emotion or impart a message.""
+}"
+art_7e87bd0d609b,openai/gpt-4o-mini,ok,,Alberta's provincial government,government,public_debate,restrictions on political statements by universities,negative,no,0.8,"The legislation comes against the backdrop of intense international debate over universities' responses to the war in Gaza, campus protests and whether academic institutions should issue statements on contentious political and social issues.",2026-12-02T14:44:13,"{
+  ""subject"": ""Alberta's provincial government"",
+  ""category"": ""government"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""restrictions on political statements by universities"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""The legislation comes against the backdrop of intense international debate over universities' responses to the war in Gaza, campus protests and whether academic institutions should issue statements on contentious political and social issues.""
+}"
+art_107a6182fbd9,openai/gpt-4o-mini,ok,,Ann Widdecombe,person,public_debate,her controversial prolife Bills and the protests against them,neutral,no,0.0,the packed church was surrounded by hostile protestors who had laid siege to the meeting,2026-12-02T14:44:12,"{
+  ""subject"": ""Ann Widdecombe"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""her controversial prolife Bills and the protests against them"",
+  ""tone"": ""neutral"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.0,
+  ""evidence"": ""the packed church was surrounded by hostile protestors who had laid siege to the meeting""
+}"
+art_0114b5089c9f,openai/gpt-4o-mini,ok,,Charlie Sheen,person,public_apology,Sheen apologized for the unkind and unfair things he said about Lowe,positive,no,1.0,"Sheen, who has had his share of troubles in recent years, apologized for the “unkind and unfair” things he said about Lowe",2026-12-02T14:44:14,"{
+  ""subject"": ""Charlie Sheen"",
+  ""category"": ""person"",
+  ""event_type"": ""public_apology"",
+  ""reason"": ""Sheen apologized for the unkind and unfair things he said about Lowe"",
+  ""tone"": ""positive"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 1.0,
+  ""evidence"": ""Sheen, who has had his share of troubles in recent years, apologized for the “unkind and unfair” things he said about Lowe""
+}"
+art_bbd4db77dc41,openai/gpt-4o-mini,ok,,Charlie Sheen,person,public_apology,unkind and unfair comments made about Rob Lowe,positive,no,0.9,Charlie Sheen apologized for the 'unkind and unfair' things he said about Lowe,2026-12-02T14:44:13,"{
+  ""subject"": ""Charlie Sheen"",
+  ""category"": ""person"",
+  ""event_type"": ""public_apology"",
+  ""reason"": ""unkind and unfair comments made about Rob Lowe"",
+  ""tone"": ""positive"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Charlie Sheen apologized for the 'unkind and unfair' things he said about Lowe""
+}"
+art_bbae600fa520,openai/gpt-4o-mini,ok,,professors,person,public_debate,championing academic freedom and free speech against progressive orthodoxy,positive,no,0.8,Professors of Principle take a stand against the illiberal dogma controlling campuses.,2026-12-02T14:44:15,"{
+  ""subject"": ""professors"",
+  ""category"": ""person"",
+  ""event_type"": ""public_debate"",
+  ""reason"": ""championing academic freedom and free speech against progressive orthodoxy"",
+  ""tone"": ""positive"",
+  ""is_cancellation"": ""no"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Professors of Principle take a stand against the illiberal dogma controlling campuses.""
+}"
+art_91004f2b5cf4,openai/gpt-4o-mini,ok,,John Wayne,cultural_work,removal,racist and bigoted remarks in a 1971 interview,negative,yes,0.9,"The five-member Orange County Board of Supervisors voted along party lines on Tuesday to begin the process of removing actor John Wayne’s name from an airport in Santa Ana, California.",2026-12-02T14:44:14,"{
+  ""subject"": ""John Wayne"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""removal"",
+  ""reason"": ""racist and bigoted remarks in a 1971 interview"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The five-member Orange County Board of Supervisors voted along party lines on Tuesday to begin the process of removing actor John Wayne’s name from an airport in Santa Ana, California.""
+}"
+art_4b19536c82ee,openai/gpt-4o-mini,ok,,John Wayne,person,removal,racist comments made in a 1971 interview,negative,yes,1.0,Orange County supervisors have now voted to rename John Wayne Airport as Orange County Airport.,2026-12-02T14:44:14,"{
+  ""subject"": ""John Wayne"",
+  ""category"": ""person"",
+  ""event_type"": ""removal"",
+  ""reason"": ""racist comments made in a 1971 interview"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 1.0,
+  ""evidence"": ""Orange County supervisors have now voted to rename John Wayne Airport as Orange County Airport.""
+}"
+art_7d8902ae0450,openai/gpt-4o-mini,ok,,Dave Chappelle,person,backlash,controversial joke about Charlie Kirk's death,negative,yes,0.8,Chappelle is challenging the circumstances surrounding the outrage itself.,2026-12-02T14:44:16,"{
+  ""subject"": ""Dave Chappelle"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""controversial joke about Charlie Kirk's death"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Chappelle is challenging the circumstances surrounding the outrage itself.""
+}"
+art_f4ce5d6e15cf,openai/gpt-4o-mini,ok,,Dave Chappelle,person,backlash,controversial joke about Charlie Kirk's death,negative,yes,0.8,Chappelle is catching heat for a controversial joke about the death of conservative activist Charlie Kirk.,2026-12-02T14:44:15,"{
+  ""subject"": ""Dave Chappelle"",
+  ""category"": ""person"",
+  ""event_type"": ""backlash"",
+  ""reason"": ""controversial joke about Charlie Kirk's death"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 0.8,
+  ""evidence"": ""Chappelle is catching heat for a controversial joke about the death of conservative activist Charlie Kirk.""
+}"
+art_365a26e7a295,openai/gpt-4o-mini,ok,,John Wayne,cultural_work,removal,"controversial comments about Black, Native American and gay people",negative,yes,1.0,"Officials in Orange County, California, voted Tuesday to rename John Wayne Airport after renewed scrutiny over the film legend’s derogatory comments about Black, Native American and gay people.",2026-12-02T14:44:16,"{
+  ""subject"": ""John Wayne"",
+  ""category"": ""cultural_work"",
+  ""event_type"": ""removal"",
+  ""reason"": ""controversial comments about Black, Native American and gay people"",
+  ""tone"": ""negative"",
+  ""is_cancellation"": ""yes"",
+  ""confidence"": 1.0,
+  ""evidence"": ""Officials in Orange County, California, voted Tuesday to rename John Wayne Airport after renewed scrutiny over the film legend’s derogatory comments about Black, Native American and gay people.""
+}"

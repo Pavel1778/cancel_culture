@@ -1,0 +1,8 @@
+{
+  "model_a": "openai/gpt-4o-mini",
+  "model_b": "mistralai/mistral-small-3.2-24b-instruct",
+  "articles": 81,
+  "errors_model_a": 0,
+  "errors_model_b": 0,
+  "run_at": "2026-12-02T15:14:23"
+}
